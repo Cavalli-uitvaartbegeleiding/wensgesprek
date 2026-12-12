@@ -696,3 +696,16 @@ summary:focus-visible {
 }
 .google-reviews:hover img { transform: translateY(-2px); }
 .google-reviews span:not(.sr-only) { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Pijltje achter links naar andere websites */
+a[target="_blank"][href^="http"]:not(.deel):not(.google-reviews):not(.knop)::after {
+  content: "";
+  display: inline-block;
+  width: .8em;
+  height: .8em;
+  margin-left: .1em;
+  vertical-align: .02em;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='square'%3E%3Cpath d='M7 17 17 7M8.5 7H17v8.5'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='square'%3E%3Cpath d='M7 17 17 7M8.5 7H17v8.5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
