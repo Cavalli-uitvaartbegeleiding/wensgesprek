@@ -699,7 +699,7 @@ summary:focus-visible {
 
 /* Pijltje achter links naar andere websites en pdf's */
 a[target="_blank"][href^="http"]:not(.deel):not(.google-reviews):not(.knop)::after,
-a[href$=".pdf"]:not(.pers-item)::after,
+a[href$=".pdf"]:not(.pers-item):not([download])::after,
 .pers-item .pers-link::after,
 .google-reviews .reviews-tekst::after {
   content: "";
@@ -717,3 +717,13 @@ a[href$=".pdf"]:not(.pers-item)::after,
 .mat-deel { border-top: 1px solid rgba(122,110,67,.25); }
 .mat-deel .mat-kop { font-size: 38px; }
 @media (max-width: 700px) { .mat-deel .mat-kop { font-size: 30px; } }
+
+/* Materialen: carrousel en QR-codes */
+.mat-carrousel { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 8px 0 20px; }
+.mat-carrousel img { width: 180px; height: auto; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+.mat-midden { justify-content: center; }
+.mat-qrs { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; }
+.mat-qr { background: #fff; border-radius: 12px; padding: 20px; text-align: center; width: 220px; box-shadow: 0 2px 10px rgba(0,0,0,.05); }
+.mat-qr img { width: 160px; height: 160px; }
+.mat-qr p { margin: 8px 0 0; font-size: 15px; }
+@media (max-width: 700px) { .mat-carrousel img { width: 140px; } }
