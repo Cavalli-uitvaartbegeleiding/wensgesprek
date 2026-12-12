@@ -573,3 +573,104 @@ summary:focus-visible {
   .faq details p { padding: 0 18px 18px; }
   .pers-item img { height: 220px; }
 }
+
+/* Deelknoppen met logo */
+.deel { gap: 9px; }
+.deel-icoon { width: 20px; height: 20px; flex: none; }
+.deel:hover .deel-icoon { color: var(--wit) !important; }
+
+/* Materialen */
+.mat-intro { text-align: center; }
+.mat-intro .knoppen { justify-content: center; }
+.mat-kop { text-align: center; font-size: 30px; }
+.mat-sub { text-align: center; max-width: 680px; margin: -6px auto 36px; }
+.mat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 28px;
+}
+.mat-kaart, .mat-tekst {
+  background: var(--wit);
+  border-radius: 6px;
+  padding: 18px 18px 22px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, .05);
+  display: flex;
+  flex-direction: column;
+}
+.mat-kaart img { width: 100%; height: auto; border-radius: 4px; margin-bottom: 16px; border: 1px solid #eee; }
+.mat-kaart h3, .mat-tekst h3 { font-size: 20px; margin-bottom: .3em; display: flex; align-items: center; gap: 10px; }
+.mat-kaart > p { font-size: 15px; margin-bottom: 12px; }
+.mat-download { list-style: none; padding: 0; margin: 0 0 16px; }
+.mat-download li + li { border-top: 1px solid #eee; }
+.mat-download a {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  align-items: baseline;
+  padding: 11px 2px;
+  text-decoration: none;
+  font-size: 15px;
+}
+.mat-download a b { color: var(--goud-tekst); font-weight: 600; min-width: 64px; }
+.mat-download a span { color: var(--tekst); }
+.mat-download a:hover span { text-decoration: underline; }
+.mat-download a::after { content: "\2193"; margin-left: auto; color: var(--goud-tekst); }
+.mat-alt { margin-top: auto; background: var(--achtergrond); border-radius: 4px; padding: 12px 14px; }
+.mat-alt p { font-size: 14px; margin-bottom: 8px; }
+.mat-label { font-weight: 600; color: var(--donker); margin-bottom: 2px !important; }
+.knop-klein {
+  align-self: flex-start;
+  background: var(--wit);
+  border: 1px solid var(--goud-tekst);
+  color: var(--goud-tekst);
+  border-radius: 20px;
+  padding: 8px 16px;
+  min-height: 40px;
+  font: 500 14px var(--body);
+  cursor: pointer;
+}
+.knop-klein:hover { background: var(--goud-tekst); color: var(--wit); }
+.mat-banners { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; }
+.mat-banner {
+  display: block;
+  background: var(--wit);
+  border-radius: 6px;
+  padding: 14px;
+  text-decoration: none;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, .05);
+}
+.mat-banner img { width: 100%; border-radius: 4px; margin-bottom: 10px; }
+.mat-banner b { color: var(--goud-tekst); }
+.mat-banner span { color: var(--tekst); font-size: 15px; }
+.mat-teksten { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 28px; }
+.mat-tekstvak {
+  white-space: pre-line;
+  font-size: 15px;
+  line-height: 1.6;
+  background: var(--achtergrond);
+  border-radius: 4px;
+  padding: 14px 16px;
+  margin: 6px 0 14px;
+  flex: 1;
+}
+.mat-video { padding-left: 1.2em; }
+.mat-video li { margin-bottom: 12px; }
+.mat-video b { color: var(--donker); }
+.mat-tabel-wrap { overflow-x: auto; }
+.mat-tabel { width: 100%; border-collapse: collapse; background: var(--wit); border-radius: 6px; overflow: hidden; font-size: 15px; }
+.mat-tabel th, .mat-tabel td { text-align: left; padding: 14px 16px; vertical-align: top; border-bottom: 1px solid #eee; }
+.mat-tabel thead th { font-family: var(--kop); color: var(--goud-tekst); font-weight: 600; }
+.mat-tabel tbody th { color: var(--donker); white-space: nowrap; }
+.mat-kleuren { list-style: none; padding: 0; margin: 0 0 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+.mat-kleuren li { background: var(--wit); border-radius: 6px; padding: 14px; font-size: 15px; }
+.staal { display: block; height: 54px; border-radius: 4px; margin-bottom: 10px; border: 1px solid #e5e5e5; }
+.huisstijl .knoppen { justify-content: center; }
+@media (max-width: 700px) {
+  .mat-tabel thead { display: none; }
+  .mat-tabel, .mat-tabel tbody, .mat-tabel tr, .mat-tabel th, .mat-tabel td { display: block; width: 100%; }
+  .mat-tabel tr { border-bottom: 1px solid #e5e5e5; padding: 6px 0; }
+  .mat-tabel th, .mat-tabel td { border: 0; padding: 6px 16px; }
+  .mat-grid, .mat-teksten, .mat-banners { grid-template-columns: 1fr; }
+}
+
+.mat-kleuren + .knoppen { justify-content: center; }

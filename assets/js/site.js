@@ -1,50 +1,75 @@
-/* Deelknoppen voor wensgesprek.nl */
+/* Deelknoppen en kopieerknoppen voor wensgesprek.nl */
 (function () {
-  var blok = document.querySelector('.delen');
-  if (!blok) return;
-  var url = blok.getAttribute('data-url');
-  var tekst = blok.getAttribute('data-tekst');
-  var titel = blok.getAttribute('data-titel');
-  var status = blok.querySelector('.deel-status');
-
-  function meld(boodschap) {
-    status.textContent = boodschap;
-    clearTimeout(meld.t);
-    meld.t = setTimeout(function () { status.textContent = ''; }, 6000);
-  }
-
-  function kopieer(boodschap) {
-    var klaar = function () { meld(boodschap); };
+  function kopieerTekst(tekst, klaar, mislukt) {
     if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(url).then(klaar, function () { handmatig(); });
+      navigator.clipboard.writeText(tekst).then(klaar, handmatig);
     } else {
       handmatig();
     }
     function handmatig() {
       var veld = document.createElement('textarea');
-      veld.value = url;
+      veld.value = tekst;
       veld.setAttribute('readonly', '');
       veld.style.position = 'absolute';
       veld.style.left = '-9999px';
       document.body.appendChild(veld);
       veld.select();
-      try { document.execCommand('copy'); klaar(); } catch (e) { meld('Kopieer deze link: ' + url); }
+      try { document.execCommand('copy'); klaar(); } catch (e) { mislukt(); }
       document.body.removeChild(veld);
     }
   }
 
-  blok.addEventListener('click', function (e) {
-    var knop = e.target.closest('[data-deel]');
+  // Deelblok
+  var blok = document.querySelector('.delen');
+  if (blok) {
+    var url = blok.getAttribute('data-url');
+    var tekst = blok.getAttribute('data-tekst');
+    var titel = blok.getAttribute('data-titel');
+    var status = blok.querySelector('.deel-status');
+    var meld = function (boodschap) {
+      status.textContent = boodschap;
+      clearTimeout(meld.t);
+      meld.t = setTimeout(function () { status.textContent = ''; }, 7000);
+    };
+
+    blok.addEventListener('click', function (e) {
+      var knop = e.target.closest('[data-deel]');
+      if (!knop) return;
+      var soort = knop.getAttribute('data-deel');
+      if (soort === 'app') {
+        var app = knop.getAttribute('data-app');
+        // Op telefoons opent dit het deelmenu, met daarin Instagram en TikTok
+        if (navigator.share) {
+          navigator.share({ title: titel, text: tekst, url: url }).catch(function () {});
+          return;
+        }
+        kopieerTekst(url, function () {
+          meld('Link gekopieerd. ' + app + ' werkt via de app: plak de link in je bericht, story of bio.');
+        }, function () { meld('Kopieer deze link: ' + url); });
+        return;
+      }
+      kopieerTekst(url, function () { meld('Link gekopieerd.'); }, function () { meld('Kopieer deze link: ' + url); });
+    });
+  }
+
+  // Kopieerknoppen op de materialenpagina
+  document.addEventListener('click', function (e) {
+    var knop = e.target.closest('[data-kopieer]');
     if (!knop) return;
-    var soort = knop.getAttribute('data-deel');
-    if (soort === 'app' && navigator.share) {
-      navigator.share({ title: titel, text: tekst, url: url }).catch(function () {});
-      return;
-    }
-    if (soort === 'app') {
-      kopieer('Link gekopieerd. Plak hem in je bericht, story of bio op Instagram of TikTok.');
-      return;
-    }
-    kopieer('Link gekopieerd.');
+    var bron = document.querySelector(knop.getAttribute('data-kopieer'));
+    if (!bron) return;
+    var origineel = knop.getAttribute('data-label') || knop.textContent;
+    knop.setAttribute('data-label', origineel);
+    kopieerTekst(bron.textContent.trim(), function () {
+      knop.textContent = 'Gekopieerd';
+      setTimeout(function () { knop.textContent = origineel; }, 2500);
+    }, function () {
+      var bereik = document.createRange();
+      bereik.selectNodeContents(bron);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(bereik);
+      knop.textContent = 'Geselecteerd, kopieer met Ctrl+C';
+    });
   });
 })();

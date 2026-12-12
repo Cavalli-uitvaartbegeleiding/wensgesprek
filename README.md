@@ -24,6 +24,8 @@ Deze repository bevat ook de website https://wensgesprek.nl, in de huisstijl van
 
 - `index.html`: homepage, met veelgestelde vragen en persartikelen
 - `contact.html`: contactpagina
+- `materialen.html`: beelden, teksten en tips om de site te delen op social media (niet in Google, wel bereikbaar via de footer)
+- `assets/materialen/`: de social-media-beelden per kanaal, voorbeelden en `wensgesprek-materialen.zip`
 - `404.html`: foutpagina
 - `home/` en `contact-wensgesprek/`: doorverwijzingen vanaf de oude Google Site
 - `pers/`: persartikelen als pdf
