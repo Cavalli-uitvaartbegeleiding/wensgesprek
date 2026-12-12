@@ -18,6 +18,18 @@ Hier komen de materialen en hulpmiddelen om wensgesprekken voor te bereiden en v
 
 Deze repository is openbaar. Zet hier nooit verslagen, namen of andere gegevens van cliënten of hun naasten in. Alleen lege sjablonen en code horen hier thuis.
 
+## Website
+
+Deze repository bevat ook de website www.wensgesprek.nl, in de huisstijl van Cavalli Uitvaartbegeleiding. De site wordt gepubliceerd via GitHub Pages vanaf `main`.
+
+- `index.html`: homepage
+- `contact.html`: contactpagina
+- `404.html`: foutpagina
+- `home/` en `contact-wensgesprek/`: doorverwijzingen vanaf de oude Google Site
+- `assets/`: stylesheet, lettertypen (lokaal gehost) en afbeeldingen
+
+Er is geen build-stap nodig.
+
 ## Contact
 
 Cavalli Uitvaartbegeleiding, Bilthoven
