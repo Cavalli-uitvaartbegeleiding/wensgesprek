@@ -20,16 +20,21 @@ Deze repository is openbaar. Zet hier nooit verslagen, namen of andere gegevens 
 
 ## Website
 
-Deze repository bevat ook de website www.wensgesprek.nl, in de huisstijl van Cavalli Uitvaartbegeleiding. De site wordt gepubliceerd via GitHub Pages vanaf `main`.
+Deze repository bevat ook de website https://wensgesprek.nl, in de huisstijl van Cavalli Uitvaartbegeleiding. De site wordt gepubliceerd via GitHub Pages vanaf `main`.
 
-- `index.html`: homepage
+- `index.html`: homepage, met veelgestelde vragen en persartikelen
 - `contact.html`: contactpagina
 - `404.html`: foutpagina
 - `home/` en `contact-wensgesprek/`: doorverwijzingen vanaf de oude Google Site
 - `pers/`: persartikelen als pdf
-- `assets/`: stylesheet, lettertypen (lokaal gehost) en afbeeldingen
+- `robots.txt`, `sitemap.xml`, `llms.txt`: voor zoekmachines en AI-assistenten
+- `assets/css/`, `assets/fonts/`: stylesheet en lokaal gehoste lettertypen
+- `assets/js/site.js`: deelknoppen (WhatsApp, LinkedIn, Facebook, Instagram, TikTok, link kopiëren)
+- `assets/img/`: foto's als WebP in meerdere breedtes (`naam-400.webp`, `naam-800.webp`, enz.), plus de deelafbeeldingen `og-*.jpg`
 
 Er is geen build-stap nodig.
+
+Pas je de tekst van een pagina aan? Werk dan ook de titel, de beschrijving en het JSON-LD-blok in de `<head>` bij, en bij de veelgestelde vragen het `FAQPage`-deel.
 
 ## Contact
 
