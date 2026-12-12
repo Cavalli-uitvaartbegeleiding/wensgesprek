@@ -727,3 +727,12 @@ a[href$=".pdf"]:not(.pers-item):not([download])::after,
 .mat-qr img { width: 160px; height: 160px; }
 .mat-qr p { margin: 8px 0 0; font-size: 15px; }
 @media (max-width: 700px) { .mat-carrousel img { width: 140px; } }
+
+/* Wachtwoord materialenpagina */
+.kluis-formulier { max-width: 420px; margin: 24px auto 0; text-align: left; }
+.kluis-formulier label { display: block; font-weight: 500; margin-bottom: 6px; color: var(--donker); }
+.kluis-rij { display: flex; gap: 10px; }
+.kluis-rij input { flex: 1; min-width: 0; font: inherit; font-size: 16px; padding: 11px 14px; border: 1px solid #cfc8ad; border-radius: 30px; background: #fff; }
+.kluis-rij input:focus-visible { outline: 2px solid var(--goud-tekst); outline-offset: 2px; }
+.kluis-melding { min-height: 1.5em; margin-top: 10px; color: #8a2d1f; }
+.kluis-rij .knop { border: 0; cursor: pointer; font-family: inherit; }
