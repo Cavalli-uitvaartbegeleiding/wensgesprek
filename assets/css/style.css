@@ -697,8 +697,10 @@ summary:focus-visible {
 .google-reviews:hover img { transform: translateY(-2px); }
 .google-reviews span:not(.sr-only) { text-decoration: underline; text-underline-offset: 3px; }
 
-/* Pijltje achter links naar andere websites */
-a[target="_blank"][href^="http"]:not(.deel):not(.google-reviews):not(.knop)::after {
+/* Pijltje achter links naar andere websites en pdf's */
+a[target="_blank"][href^="http"]:not(.deel):not(.google-reviews):not(.knop)::after,
+a[href$=".pdf"]:not(.pers-item)::after,
+.pers-item .pers-link::after {
   content: "";
   display: inline-block;
   width: .8em;
