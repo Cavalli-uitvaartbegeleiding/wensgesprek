@@ -72,4 +72,38 @@
       knop.textContent = 'Geselecteerd, kopieer met Ctrl+C';
     });
   });
+
+  // E-mailhandtekeningen: kopieer met opmaak, zodat je ze in Gmail of Outlook kunt plakken
+  document.addEventListener('click', function (e) {
+    var knop = e.target.closest('[data-kopieer-html]');
+    if (!knop) return;
+    var bron = document.querySelector(knop.getAttribute('data-kopieer-html'));
+    if (!bron) return;
+    var origineel = knop.getAttribute('data-label') || knop.textContent;
+    knop.setAttribute('data-label', origineel);
+    function gelukt() {
+      knop.textContent = 'Gekopieerd, nu plakken';
+      setTimeout(function () { knop.textContent = origineel; }, 3000);
+    }
+    function viaSelectie() {
+      var bereik = document.createRange();
+      bereik.selectNodeContents(bron);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(bereik);
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (err) {}
+      if (ok) { sel.removeAllRanges(); gelukt(); }
+      else knop.textContent = 'Geselecteerd, kopieer met Ctrl+C';
+    }
+    if (navigator.clipboard && window.ClipboardItem && window.isSecureContext) {
+      var item = new ClipboardItem({
+        'text/html': new Blob([bron.innerHTML], { type: 'text/html' }),
+        'text/plain': new Blob([bron.innerText], { type: 'text/plain' })
+      });
+      navigator.clipboard.write([item]).then(gelukt, viaSelectie);
+    } else {
+      viaSelectie();
+    }
+  });
 })();

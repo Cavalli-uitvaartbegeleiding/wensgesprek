@@ -736,3 +736,11 @@ a[href$=".pdf"]:not(.pers-item):not([download])::after,
 .kluis-rij input:focus-visible { outline: 2px solid var(--goud-tekst); outline-offset: 2px; }
 .kluis-melding { min-height: 1.5em; margin-top: 10px; color: #8a2d1f; }
 .kluis-rij .knop { border: 0; cursor: pointer; font-family: inherit; }
+
+/* Materialen: e-mailhandtekeningen */
+.mat-sig-uitleg { max-width: 760px; margin: 0 auto 24px; background: #fff; border-radius: 12px; padding: 18px 22px; font-size: 15px; }
+.mat-sig-uitleg p { margin: 0 0 8px; }
+.mat-sig-uitleg p:last-child { margin: 0; }
+.mat-sig { background: #fff; border: 1px solid #ece8da; border-radius: 8px; padding: 18px; margin-bottom: 12px; overflow-x: auto; }
+.mat-sig a::after { content: none !important; }
+.mat-teksten.mat-sigs { grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr)); }
