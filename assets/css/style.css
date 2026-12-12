@@ -700,7 +700,8 @@ summary:focus-visible {
 /* Pijltje achter links naar andere websites en pdf's */
 a[target="_blank"][href^="http"]:not(.deel):not(.google-reviews):not(.knop)::after,
 a[href$=".pdf"]:not(.pers-item)::after,
-.pers-item .pers-link::after {
+.pers-item .pers-link::after,
+.google-reviews .reviews-tekst::after {
   content: "";
   display: inline-block;
   width: .8em;
