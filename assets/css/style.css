@@ -744,3 +744,17 @@ a[href$=".pdf"]:not(.pers-item):not([download])::after,
 .mat-sig { background: #fff; border: 1px solid #ece8da; border-radius: 8px; padding: 18px; margin-bottom: 12px; overflow-x: auto; }
 .mat-sig a::after { content: none !important; }
 .mat-teksten.mat-sigs { grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr)); }
+
+/* Families en zorgverleners */
+a.knop-klein { display: inline-flex; align-items: center; text-decoration: none; }
+.knoppen-klein { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.mat-gp img { width: 100%; height: auto; border-radius: 4px; margin-bottom: 12px; }
+.mat-gp .mat-label { font-weight: 400; font-size: 14px; margin: 8px 0 6px !important; }
+.mat-gp .mat-label a { color: var(--goud-tekst); word-break: break-all; }
+.mat-plan-wrap { overflow-x: auto; margin: 8px 0 24px; }
+.mat-plan { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 640px; }
+.mat-plan th, .mat-plan td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e4dfcc; vertical-align: top; }
+.mat-plan th { font-family: var(--kop, Lora), serif; font-weight: 400; color: var(--goud-tekst); font-size: 17px; }
+.mat-plan td:first-child { white-space: nowrap; color: var(--goud-tekst); }
+.mat-tips { padding-left: 20px; }
+.mat-tips li { margin-bottom: 8px; }
