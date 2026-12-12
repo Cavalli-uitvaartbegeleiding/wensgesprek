@@ -401,3 +401,55 @@ blockquote {
   .nav .lang { display: none; }
   .header .wrap { flex-wrap: nowrap; }
 }
+
+/* Pers */
+.pers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+  max-width: 980px;
+  margin: 0 auto;
+}
+.pers-item {
+  display: flex;
+  flex-direction: column;
+  background: var(--wit);
+  border-radius: 6px;
+  padding: 20px 20px 26px;
+  text-decoration: none;
+  color: var(--tekst);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, .05);
+  transition: transform .2s, box-shadow .2s;
+}
+.pers-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .08);
+  color: var(--tekst);
+}
+.pers-item img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 4px;
+  margin-bottom: 18px;
+  border: 1px solid #eee;
+}
+.pers-titel {
+  font-family: var(--kop);
+  font-size: 19px;
+  font-weight: 500;
+  color: var(--goud);
+  line-height: 1.35;
+}
+.pers-bron { font-size: 14px; margin-top: 4px; }
+.pers-link {
+  margin-top: auto;
+  padding-top: 14px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--goud-donker);
+}
+@media (max-width: 700px) {
+  .pers { grid-template-columns: 1fr; }
+}

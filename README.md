@@ -26,6 +26,7 @@ Deze repository bevat ook de website www.wensgesprek.nl, in de huisstijl van Cav
 - `contact.html`: contactpagina
 - `404.html`: foutpagina
 - `home/` en `contact-wensgesprek/`: doorverwijzingen vanaf de oude Google Site
+- `pers/`: persartikelen als pdf
 - `assets/`: stylesheet, lettertypen (lokaal gehost) en afbeeldingen
 
 Er is geen build-stap nodig.
