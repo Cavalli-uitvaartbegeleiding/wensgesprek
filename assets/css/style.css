@@ -712,3 +712,8 @@ a[href$=".pdf"]:not(.pers-item)::after,
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='square'%3E%3Cpath d='M7 17 17 7M8.5 7H17v8.5'/%3E%3C/svg%3E") center / contain no-repeat;
           mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='square'%3E%3Cpath d='M7 17 17 7M8.5 7H17v8.5'/%3E%3C/svg%3E") center / contain no-repeat;
 }
+
+/* Materialen: twee delen */
+.mat-deel { border-top: 1px solid rgba(122,110,67,.25); }
+.mat-deel .mat-kop { font-size: 38px; }
+@media (max-width: 700px) { .mat-deel .mat-kop { font-size: 30px; } }
