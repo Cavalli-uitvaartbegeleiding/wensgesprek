@@ -674,3 +674,25 @@ summary:focus-visible {
 }
 
 .mat-kleuren + .knoppen { justify-content: center; }
+
+/* Google Reviews in de footer */
+.google-reviews {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 6px;
+  text-decoration: none;
+}
+.footer .google-reviews:hover { text-decoration: none; }
+.google-reviews img {
+  width: 170px;
+  height: auto;
+  background: var(--wit);
+  border-radius: 6px;
+  padding: 10px 14px;
+  box-sizing: content-box;
+  transition: transform .2s;
+}
+.google-reviews:hover img { transform: translateY(-2px); }
+.google-reviews span:not(.sr-only) { text-decoration: underline; text-underline-offset: 3px; }
