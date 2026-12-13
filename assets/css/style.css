@@ -839,3 +839,17 @@ a.route { display: inline-block; margin-left: 6px; font-size: 14px; color: var(-
   .nav a, .nav-knop { padding: 8px 6px; font-size: 14.5px; }
   .nav-knop { gap: 4px; }
 }
+
+/* Reviews, auteur, footer */
+.reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 32px 0 24px; }
+.review { margin: 0; background: var(--wit); border-radius: 10px; padding: 28px 26px; box-shadow: 0 6px 18px rgba(0,0,0,.05); }
+.review blockquote { margin: 0; padding: 0; border: 0; font-family: var(--kop); font-size: 18px; line-height: 1.55; color: var(--donker); font-style: italic; }
+.review figcaption { margin-top: 14px; font-size: 14px; color: var(--goud-tekst); }
+@media (max-width: 900px) { .reviews { grid-template-columns: 1fr; } }
+.bijgewerkt { font-size: 14px; color: #6b6b6b; margin-top: -8px; }
+.footer-onder a { color: inherit; margin-left: 10px; }
+.nav-kort { display: none; }
+@media (max-width: 600px) {
+  .nav-lang { display: none; }
+  .nav-kort { display: inline; }
+}
