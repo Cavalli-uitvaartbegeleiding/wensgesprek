@@ -814,3 +814,4 @@ a.knop-klein { display: inline-flex; align-items: center; text-decoration: none;
 .zijmenu a:hover { color: var(--goud-tekst); }
 .zijmenu a[aria-current="page"] { color: var(--goud-tekst); font-weight: 600; border-left-color: var(--goud); }
 @media (max-width: 1000px) { .gids-raster { grid-template-columns: 1fr; gap: 0; } .zijmenu { display: none; } }
+a.route { display: inline-block; margin-left: 6px; font-size: 14px; color: var(--goud-tekst); white-space: nowrap; }
