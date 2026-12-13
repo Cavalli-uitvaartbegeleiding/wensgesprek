@@ -758,3 +758,45 @@ a.knop-klein { display: inline-flex; align-items: center; text-decoration: none;
 .mat-plan td:first-child { white-space: nowrap; color: var(--goud-tekst); }
 .mat-tips { padding-left: 20px; }
 .mat-tips li { margin-bottom: 8px; }
+
+/* Informatiepagina's */
+.gids .intro, .checklist .intro { font-size: 19px; line-height: 1.6; }
+.gids h2, .checklist h2 { margin-top: 44px; }
+.gids .knoppen, .checklist .knoppen { margin: 20px 0 8px; }
+.stippen, .vinklijst { list-style: none; padding: 0; margin: 0 0 18px; }
+.stippen li, .vinklijst li { position: relative; padding-left: 30px; margin-bottom: 10px; line-height: 1.6; }
+.stippen li::before { content: ""; position: absolute; left: 4px; top: .6em; width: 10px; height: 10px; border-radius: 50%; background: var(--goud); }
+.vinklijst li::before { content: ""; position: absolute; left: 0; top: .3em; width: 16px; height: 16px; border: 2px solid var(--goud-tekst); border-radius: 3px; }
+.stappen { padding-left: 22px; }
+.stappen li { margin-bottom: 14px; line-height: 1.6; padding-left: 6px; }
+.stappen li::marker { color: var(--goud-tekst); font-family: var(--kop); font-weight: 600; }
+.opties dt { font-family: var(--kop); color: var(--goud-tekst); font-size: 20px; margin-top: 18px; }
+.opties dd { margin: 4px 0 0; line-height: 1.6; }
+.tip { background: var(--achtergrond); border-left: 4px solid var(--goud); padding: 16px 20px; border-radius: 4px; margin: 20px 0; }
+.checklist-cta { background: var(--achtergrond); border-radius: 8px; padding: 28px 32px; margin-top: 48px; }
+.checklist-cta h2 { margin-top: 0; }
+.regio { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 18px; margin: 18px 0; }
+.regio-blok { background: var(--achtergrond); border-radius: 6px; padding: 18px 20px; }
+.regio-blok h3 { font-size: 18px; margin: 0 0 10px; color: var(--goud-tekst); }
+.regio-blok ul { margin: 0; padding-left: 18px; font-size: 15px; line-height: 1.5; }
+.regio-blok li { margin-bottom: 6px; }
+.kaarten { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; margin: 18px 0 8px; }
+.kaart-link { display: flex; flex-direction: column; gap: 6px; background: var(--wit); border: 1px solid #e4dfcc; border-radius: 8px; padding: 20px 22px; text-decoration: none; color: var(--tekst); transition: border-color .15s, box-shadow .15s; }
+.kaart-link:hover { border-color: var(--goud-tekst); box-shadow: 0 4px 14px rgba(0,0,0,.06); }
+.kaart-link b { font-family: var(--kop); font-weight: 400; font-size: 20px; color: var(--goud-tekst); }
+.kaart-link span { font-size: 15px; line-height: 1.5; }
+.kaarten--klein .kaart-link { padding: 14px 18px; }
+.kaarten--klein .kaart-link b { font-size: 17px; }
+.verder-kop { margin-top: 48px; }
+.midden { text-align: center; }
+.nieuws-item { border-bottom: 1px solid #e4dfcc; padding: 22px 0; }
+.nieuws-item time { font-size: 14px; color: var(--goud-tekst); font-weight: 600; }
+.nieuws-item h2 { margin: 4px 0 8px !important; font-size: 26px; }
+.nieuws-item p { margin: 0; }
+.footer .wrap { grid-template-columns: 1fr 1.1fr 1fr 1.1fr; }
+@media (max-width: 1100px) { .footer .wrap { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 900px) { .footer .wrap { grid-template-columns: 1fr; } }
+@media print {
+  .topbar, .header, .footer, .footer-onder, .delen, .hero, .knoppen, .checklist-cta, .verder-kop, .kaarten { display: none !important; }
+  body { font-size: 12pt; }
+}
