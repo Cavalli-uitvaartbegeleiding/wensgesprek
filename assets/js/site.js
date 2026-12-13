@@ -107,3 +107,14 @@
     }
   });
 })();
+
+// Hoofdmenu: Informatie openen en sluiten
+(function () {
+  var sub = document.querySelector('.nav-sub');
+  if (!sub) return;
+  var knop = sub.querySelector('.nav-knop');
+  function zet(open) { sub.classList.toggle('open', open); knop.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+  knop.addEventListener('click', function (e) { e.stopPropagation(); zet(!sub.classList.contains('open')); });
+  document.addEventListener('click', function (e) { if (!sub.contains(e.target)) zet(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sub.classList.contains('open')) { zet(false); knop.focus(); } });
+})();
