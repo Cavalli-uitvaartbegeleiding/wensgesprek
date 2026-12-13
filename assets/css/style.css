@@ -804,3 +804,13 @@ a.knop-klein { display: inline-flex; align-items: center; text-decoration: none;
 .inhoud-kort { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 8px; }
 .inhoud-kort a { border: 1px solid var(--goud-tekst); color: var(--goud-tekst); border-radius: 20px; padding: 6px 14px; text-decoration: none; font-size: 15px; }
 .inhoud-kort a:hover { background: var(--goud-tekst); color: var(--wit); }
+.gids-raster { display: grid; grid-template-columns: 240px minmax(0, 760px); gap: 56px; justify-content: center; }
+.zijmenu { position: sticky; top: 110px; align-self: start; font-size: 15px; max-height: calc(100vh - 130px); overflow-y: auto; }
+.zijmenu-kop { font-family: var(--kop); color: var(--goud-tekst); font-size: 17px; margin: 18px 0 6px !important; }
+.zijmenu-kop:first-child { margin-top: 0 !important; }
+.zijmenu ul { list-style: none; margin: 0; padding: 0 0 10px; border-bottom: 1px solid #e4dfcc; }
+.zijmenu li { margin: 0; }
+.zijmenu a { display: block; padding: 5px 0 5px 12px; color: var(--tekst); text-decoration: none; border-left: 2px solid transparent; }
+.zijmenu a:hover { color: var(--goud-tekst); }
+.zijmenu a[aria-current="page"] { color: var(--goud-tekst); font-weight: 600; border-left-color: var(--goud); }
+@media (max-width: 1000px) { .gids-raster { grid-template-columns: 1fr; gap: 0; } .zijmenu { display: none; } }
