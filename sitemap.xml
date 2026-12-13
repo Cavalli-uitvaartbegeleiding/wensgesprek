@@ -66,4 +66,19 @@
     <loc>https://wensgesprek.nl/downloads/mijn-uitvaartwensen.pdf</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
+  <url>
+    <loc>https://wensgesprek.nl/locaties.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <image:image><image:loc>https://wensgesprek.nl/assets/img/og-locaties.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wensgesprek.nl/na-de-uitvaart.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <image:image><image:loc>https://wensgesprek.nl/assets/img/og-na-de-uitvaart.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://wensgesprek.nl/kosten.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <image:image><image:loc>https://wensgesprek.nl/assets/img/og-kosten.jpg</image:loc></image:image>
+  </url>
 </urlset>
