@@ -856,3 +856,12 @@ a.route { display: inline-block; margin-left: 6px; font-size: 14px; color: var(-
 .nav ul { align-items: center; }
 .nav-knop { line-height: 26.4px; line-height: 1.65; margin: 0; }
 .nav a, .nav-knop { white-space: nowrap; }
+
+/* Taalkeuze bovenaan */
+.talen { margin-right: auto; display: flex; gap: 2px; }
+.topbar .talen a { padding: 4px 7px; color: var(--donker); font-size: 13px; letter-spacing: .04em; border-radius: 3px; }
+.topbar .talen a:hover { color: var(--goud-tekst); text-decoration: underline; }
+.topbar .talen a[aria-current] { color: var(--wit); background: var(--goud-tekst); }
+@media (max-width: 600px) {
+  .topbar .wrap { justify-content: space-between; }
+}
