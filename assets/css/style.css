@@ -902,3 +902,7 @@ a.route { display: inline-block; margin-left: 6px; font-size: 14px; color: var(-
 .ook-in h3 { margin-top: 18px; }
 .ook-in p { margin: 0 0 10px; }
 .ook-in { margin-bottom: 16px; }
+@media (max-width: 600px) {
+  .hero { padding: 44px 0 28px; }
+  .hero-box { padding: 18px 22px; }
+}
