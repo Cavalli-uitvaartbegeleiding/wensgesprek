@@ -909,3 +909,10 @@ a.route { display: inline-block; margin-left: 6px; font-size: 14px; color: var(-
 .adressen p { margin: 0 0 16px; }
 .adressen strong { font-weight: 600; }
 .adressen + h3 { margin-top: 4px; }
+
+/* Vestigingspagina's */
+.vestiging-kaart { background: var(--achtergrond); border-left: 4px solid var(--goud); padding: 20px 24px; margin: 0 0 20px; }
+.vestiging-kaart p { margin: 0 0 12px; }
+.vestiging-kaart p:last-child { margin: 0; }
+.citaat { border-left: 3px solid var(--goud); padding-left: 18px; font-style: italic; }
+.adressen a, .ook-in-dt a { color: inherit; }
