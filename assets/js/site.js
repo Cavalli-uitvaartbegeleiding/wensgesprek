@@ -118,3 +118,16 @@
   document.addEventListener('click', function (e) { if (!sub.contains(e.target)) zet(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && sub.classList.contains('open')) { zet(false); knop.focus(); } });
 })();
+
+// Hamburgermenu op mobiel
+(function () {
+  var knop = document.querySelector('.menu-knop');
+  var header = document.querySelector('.header');
+  if (!knop || !header) return;
+  function zet(open) { header.classList.toggle('menu-open', open); knop.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+  knop.addEventListener('click', function (e) { e.stopPropagation(); zet(!header.classList.contains('menu-open')); });
+  document.addEventListener('click', function (e) { if (header.classList.contains('menu-open') && !header.contains(e.target)) zet(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && header.classList.contains('menu-open')) { zet(false); knop.focus(); } });
+  header.querySelectorAll('.nav a').forEach(function (a) { a.addEventListener('click', function () { zet(false); }); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 800) zet(false); });
+})();

@@ -865,3 +865,37 @@ a.route { display: inline-block; margin-left: 6px; font-size: 14px; color: var(-
 @media (max-width: 600px) {
   .topbar .wrap { justify-content: space-between; }
 }
+
+/* Hamburgermenu op mobiel */
+.menu-knop { display: none; }
+@media (max-width: 800px) {
+  .menu-knop { display: inline-flex; align-items: center; gap: 10px; margin-left: auto; padding: 10px 6px 10px 12px; background: none; border: 0; cursor: pointer; font-family: var(--kop); font-size: 15px; color: var(--donker); }
+  .menu-streep, .menu-streep::before, .menu-streep::after { display: block; width: 22px; height: 2px; background: var(--donker); border-radius: 2px; transition: transform .2s, background .2s; }
+  .menu-streep { position: relative; }
+  .menu-streep::before, .menu-streep::after { content: ""; position: absolute; left: 0; }
+  .menu-streep::before { top: -7px; }
+  .menu-streep::after { top: 7px; }
+  .menu-knop[aria-expanded="true"] .menu-streep { background: transparent; }
+  .menu-knop[aria-expanded="true"] .menu-streep::before { transform: translateY(7px) rotate(45deg); }
+  .menu-knop[aria-expanded="true"] .menu-streep::after { transform: translateY(-7px) rotate(-45deg); }
+
+  .header .wrap { flex-wrap: nowrap; }
+  .nav { display: none; position: absolute; top: 100%; left: 0; right: 0; z-index: 30; background: var(--wit); box-shadow: 0 14px 30px rgba(0,0,0,.12); border-top: 1px solid #ece9df; max-height: calc(100vh - 120px); overflow-y: auto; }
+  .header.menu-open .nav { display: block; }
+  .nav ul { display: block; padding: 6px 20px 14px; }
+  .nav > ul > li { border-bottom: 1px solid #f0ede4; }
+  .nav > ul > li:last-child { border-bottom: 0; }
+  .nav-home { display: block !important; }
+  .nav a, .nav-knop { padding: 14px 4px; font-size: 17px; width: 100%; white-space: normal; }
+  .nav .lang { display: inline !important; }
+  .nav-lang { display: inline !important; }
+  .nav-kort { display: none !important; }
+  .nav-knop { justify-content: space-between; text-align: left; }
+  .nav-paneel { position: static; display: none; box-shadow: none; border: 0; border-radius: 0; padding: 0 0 12px 12px; max-height: none; overflow: visible; grid-template-columns: 1fr; gap: 10px; }
+  .nav-sub.open .nav-paneel { display: grid; }
+  .nav-paneel ul { padding: 0; }
+  .nav-paneel li { border: 0; }
+  .nav-paneel a { padding: 7px 0; font-size: 15.5px; }
+  .nav-kop { font-size: 16px; margin: 8px 0 2px; }
+}
+@media (max-width: 800px) and (hover: hover) { .nav-sub:hover .nav-paneel { display: none; } .nav-sub.open:hover .nav-paneel { display: grid; } }
