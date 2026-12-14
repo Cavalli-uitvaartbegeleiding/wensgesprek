@@ -899,3 +899,6 @@ a.route { display: inline-block; margin-left: 6px; font-size: 14px; color: var(-
   .nav-kop { font-size: 16px; margin: 8px 0 2px; }
 }
 @media (max-width: 800px) and (hover: hover) { .nav-sub:hover .nav-paneel { display: none; } .nav-sub.open:hover .nav-paneel { display: grid; } }
+.ook-in h3 { margin-top: 18px; }
+.ook-in p { margin: 0 0 10px; }
+.ook-in { margin-bottom: 16px; }
