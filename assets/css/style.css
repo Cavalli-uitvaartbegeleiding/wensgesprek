@@ -916,7 +916,3 @@ a.route { display: inline-block; margin-left: 6px; font-size: 14px; color: var(-
 .vestiging-kaart p:last-child { margin: 0; }
 .citaat { border-left: 3px solid var(--goud); padding-left: 18px; font-style: italic; }
 .adressen a, .ook-in-dt a { color: inherit; }
-
-/* Logo Wensgesprek.nl */
-.logo img { width: 150px; height: auto; }
-@media (max-width: 600px) { .logo img { width: 112px; } }
